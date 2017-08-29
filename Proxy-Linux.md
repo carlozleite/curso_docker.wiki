@@ -18,6 +18,7 @@
 **(2) Add proxy in /etc/systemd/system/docker.service.d/http-proxy.conf file:**
 
 `[Service]`
+
 `Environment="HTTP_PROXY=USER:SENHA@http://proxylatam.indra.es:8080"`
 `Environment="HTTPS_PROXY=USER:SENHA@http://proxylatam.indra.es:8080"`
 `Environment="NO_PROXY=USER:SENHA@http://proxylatam.indra.es:8080"`
